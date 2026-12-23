@@ -1,0 +1,37 @@
+{
+  "accuracy": 0.8685,
+  "precision": 0.8725985844287159,
+  "recall": 0.863,
+  "f1": 0.8677727501256913,
+  "auc": 0.937257,
+  "confusion_matrix": [
+    [
+      874,
+      126
+    ],
+    [
+      137,
+      863
+    ]
+  ],
+  "n_samples": 2000,
+  "n_real": 1000,
+  "n_fake": 1000,
+  "threshold": 0.5,
+  "split": "test",
+  "weights": "best_model.pth",
+  "label_convention": "0=Real,1=Fake",
+  "evaluated_at": "2026-12-20T08:03:12.451276+00:00",
+  "dataset": {
+    "name": "TheKernel01/140k-Real-and-Fake-Faces",
+    "source": "HuggingFace; license: cc (per dataset card)",
+    "held_out_test_split": "test-00000-of-00002.parquet (never used for training or model selection)",
+    "test_images": 2000,
+    "test_real": 1000,
+    "test_fake": 1000,
+    "train_images": 2400,
+    "validation_images": 800,
+    "preprocessing": "primary face crop (OpenCV Haar cascade, full-image fallback) then 224x224 ImageNet normalization, matching the app pipeline"
+  },
+  "weights_sha256": "57fbfbe81256bbb9998c1e9565a67a01516ae8e9c48f9136bd2f3df90e68fbf8"
+}

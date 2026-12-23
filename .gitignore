@@ -1,0 +1,43 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Project data / runtime
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/reports/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+# .vscode/ is kept so VS Code opens ready to run
+.idea/
+
+# Model weights (large/binary) - keep placeholder only
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.h5
+models/*.keras
+models/*.pkl
+!models/.gitkeep
+
+# Training images (large)
+dataset/

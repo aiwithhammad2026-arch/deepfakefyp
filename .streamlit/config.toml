@@ -1,0 +1,63 @@
+# Deepfake Detection System theme.
+# Light theme is the primary Facebook-inspired professional identity.
+# Dark theme is kept available via Streamlit appearance settings.
+
+[theme]
+base = "light"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+baseRadius = "10px"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1.25rem"
+paddingBottom = "2rem"
+
+[theme.dark]
+primaryColor = "#3985F7"
+backgroundColor = "#101318"
+secondaryBackgroundColor = "#1D2430"
+textColor = "#F5F7FA"
+borderColor = "#303846"
+linkColor = "#3985F7"
+chartCategoricalColors = ["#3985F7", "#22C55E", "#F59E0B", "#EF4444", "#A78BFA", "#AAB3C2"]
+chartSequentialColors = ["#101318", "#151B24", "#1D2633", "#243247", "#2B4260", "#34577F", "#3D6EA3", "#5A93C8", "#8AB7E1", "#D6E8FA"]
+
+[theme.light]
+primaryColor = "#1877F2"
+backgroundColor = "#F0F2F5"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1C1E21"
+borderColor = "#E4E6EB"
+linkColor = "#1877F2"
+chartCategoricalColors = ["#1877F2", "#31A24C", "#F59E0B", "#E53935", "#8B5CF6", "#65676B"]
+chartSequentialColors = ["#F0F2F5", "#E7F3FF", "#D0E7FF", "#A8D0FF", "#7AB5FF", "#4E97F5", "#2E7FE8", "#1877F2", "#1464CC", "#0F4FA3"]
+
+[theme.dark.sidebar]
+backgroundColor = "#171B23"
+secondaryBackgroundColor = "#1D2430"
+textColor = "#F5F7FA"
+borderColor = "#303846"
+primaryColor = "#3985F7"
+linkColor = "#3985F7"
+codeTextColor = "#F5F7FA"
+codeBackgroundColor = "#1D2430"
+
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F2F5"
+textColor = "#1C1E21"
+borderColor = "#E4E6EB"
+primaryColor = "#1877F2"
+linkColor = "#1877F2"
+codeTextColor = "#1C1E21"
+codeBackgroundColor = "#F0F2F5"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# Local-only by default. Set APP_PASSWORD and review this file before exposing the app.
+address = "localhost"
+maxUploadSize = 25
+enableCORS = true
+enableXsrfProtection = true
